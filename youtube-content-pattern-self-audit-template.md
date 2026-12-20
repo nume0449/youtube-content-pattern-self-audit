@@ -41,4 +41,5 @@ This report counts observable publishing patterns. It does not decide whether a 
 
 1. Open similar-title pairs and compare the viewer promise with the actual content.
 2. Check thumbnails and descriptions separately for repeated wording or layout.
-3. Do not claim that the channel is safe, approved, or recoverable from these counts alone.
+3. Review the channel's main theme, newest and most-viewed videos, metadata, and About section; these are examples YouTube says a reviewer may consider. Official guidance: https://support.google.com/youtube/answer/1311392
+4. Do not claim that the channel is safe, approved, or recoverable from these counts alone.
